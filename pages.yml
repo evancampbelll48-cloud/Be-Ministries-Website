@@ -1,6 +1,6 @@
 # Pages CMS setup: the editor at app.pagescms.org reads this file.
 media:
-  input: static/img
+  input: img
   output: /img
 content:
 - name: pages
@@ -10,7 +10,7 @@ content:
   - name: index
     label: Home
     type: file
-    path: content/index.json
+    path: index.json
     format: json
     fields:
     - name: page
@@ -75,7 +75,7 @@ content:
   - name: visit
     label: Plan a Visit
     type: file
-    path: content/visit.json
+    path: visit.json
     format: json
     fields:
     - name: page
@@ -173,7 +173,7 @@ content:
   - name: ministries
     label: Ministries
     type: file
-    path: content/ministries.json
+    path: ministries.json
     format: json
     fields:
     - name: page
@@ -359,7 +359,7 @@ content:
   - name: youth
     label: Be Youth
     type: file
-    path: content/youth.json
+    path: youth.json
     format: json
     fields:
     - name: page
@@ -491,7 +491,7 @@ content:
   - name: youth_sports
     label: Be Panthers
     type: file
-    path: content/youth-sports.json
+    path: youth-sports.json
     format: json
     fields:
     - name: page
@@ -674,7 +674,7 @@ content:
   - name: be_complete
     label: Be Complete
     type: file
-    path: content/be-complete.json
+    path: be-complete.json
     format: json
     fields:
     - name: page
@@ -812,7 +812,7 @@ content:
   - name: confession
     label: Confession
     type: file
-    path: content/confession.json
+    path: confession.json
     format: json
     fields:
     - name: page
@@ -899,7 +899,7 @@ content:
   - name: outreach
     label: Outreach
     type: file
-    path: content/outreach.json
+    path: outreach.json
     format: json
     fields:
     - name: page
@@ -1075,7 +1075,7 @@ content:
   - name: greenhouse
     label: The Greenhouse
     type: file
-    path: content/greenhouse.json
+    path: greenhouse.json
     format: json
     fields:
     - name: page
@@ -1270,7 +1270,7 @@ content:
   - name: testimonials
     label: Testimonials
     type: file
-    path: content/testimonials.json
+    path: testimonials.json
     format: json
     fields:
     - name: page
@@ -1400,7 +1400,7 @@ content:
   - name: sermons
     label: Sermons
     type: file
-    path: content/sermons.json
+    path: sermons.json
     format: json
     fields:
     - name: page
@@ -1489,7 +1489,7 @@ content:
   - name: give
     label: Give
     type: file
-    path: content/give.json
+    path: give.json
     format: json
     fields:
     - name: page
@@ -1622,7 +1622,7 @@ content:
   - name: contact
     label: Contact
     type: file
-    path: content/contact.json
+    path: contact.json
     format: json
     fields:
     - name: page
@@ -1706,7 +1706,7 @@ content:
 - name: site
   label: Every page (header, footer, slogan)
   type: file
-  path: content/site.json
+  path: site.json
   format: json
   fields:
   - name: header

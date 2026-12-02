@@ -25,17 +25,20 @@
 
 ## How it works (for whoever helps with the site later)
 
-| Folder | What's in it |
+All files sit side by side in this repository:
+
+| Files | What they are |
 |---|---|
-| `content/` | All the words, links and photo choices, one file per page (`site.json` is shared) |
-| `templates/` | The page layouts, with `{{section.field}}` placeholders |
-| `static/` | Design (`styles.css`), script, logos and photos (`static/img`) |
-| `build.py` | Fills the templates with the content and writes the finished site to `site/` |
+| `*.json` | All the words, links and photo choices, one file per page (`site.json` is shared) |
+| `*.html` | The page layouts, with `{{section.field}}` placeholders (`_layout.html` and `_visit.html` are shared pieces) |
+| `styles.css`, `script.js` | Design and the small script |
+| `*.jpg`, `*.png` | Logos and photos; photos uploaded later through the editor go in `img/` |
+| `build.py` | Fills the layouts with the content and writes the finished site to `site/` |
 | `.pages.yml` | Tells Pages CMS which boxes to show |
 
 **Hosting:** Cloudflare Pages, connected to this GitHub repository.
 Build command `python3 build.py`, output folder `site`.
 
-To change the layout or design, edit `templates/` or `static/styles.css`.
-If you add a new text spot to a template, also add it to that page's
-`content/*.json` file and to `.pages.yml`.
+To change the layout or design, edit the `.html` layouts or `styles.css`.
+If you add a new text spot to a layout, also add it to that page's
+`.json` file and to `.pages.yml`.
