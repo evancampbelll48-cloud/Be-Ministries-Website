@@ -1,0 +1,1904 @@
+# Pages CMS setup: the editor at app.pagescms.org reads this file.
+media:
+  input: static/img
+  output: /img
+content:
+- name: pages
+  label: Pages
+  type: group
+  items:
+  - name: index
+    label: Home
+    type: file
+    path: content/index.json
+    format: json
+    fields:
+    - name: page
+      label: Page name and search description
+      type: object
+      fields:
+      - name: title
+        label: Browser tab name
+        type: string
+      - name: description
+        label: Search engine description
+        type: text
+    - name: s01
+      label: 'Section 1: you were made to be.'
+      type: object
+      fields:
+      - name: f01
+        label: Photo — outreach-meal.jpg
+        type: image
+      - name: f02
+        label: Photo description — Families sharing a meal together at Be Ministrie…
+        type: string
+      - name: f03
+        label: Small label — welcome to be ministries
+        type: string
+      - name: f04
+        label: Big title — you were
+        type: string
+      - name: f05
+        label: Big title — made
+        type: string
+      - name: f06
+        label: Big title — to be.
+        type: string
+      - name: f07
+        label: Link text — Plan a visit
+        type: string
+      - name: f08
+        label: Link text — Ministries
+        type: string
+      - name: f09
+        label: Link text — Be Youth
+        type: string
+      - name: f10
+        label: Link text — Outreach
+        type: string
+      - name: f11
+        label: Link text — Sermons
+        type: string
+      - name: f12
+        label: Link text — Give
+        type: string
+      - name: f13
+        label: Paragraph — 193 E Church St, Marion, OH
+        type: string
+      - name: f14
+        label: Paragraph — (740) 382-9507
+        type: string
+      - name: f15
+        label: Paragraph — be@be-church.com
+        type: string
+  - name: visit
+    label: Plan a Visit
+    type: file
+    path: content/visit.json
+    format: json
+    fields:
+    - name: page
+      label: Page name and search description
+      type: object
+      fields:
+      - name: title
+        label: Browser tab name
+        type: string
+      - name: description
+        label: Search engine description
+        type: text
+    - name: s01
+      label: 'Section 1: We saved you a seat.'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Plan a visit
+        type: string
+      - name: f02
+        label: Big title — We saved you a seat.
+        type: string
+      - name: f03
+        label: Paragraph — Visiting a new church can feel like a big step.…
+        type: text
+    - name: s02
+      label: 'Section 2: Figure'
+      type: object
+      fields:
+      - name: f01
+        label: Photo — building.jpg
+        type: image
+      - name: f02
+        label: Photo description — The Be Ministries building at 193 E Church St in…
+        type: string
+    - name: s04
+      label: 'Section 4: Sundays at Be'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Service times
+        type: string
+      - name: f02
+        label: Section title — Sundays at Be
+        type: string
+      - name: f03
+        label: 'Bold text — Service times:'
+        type: string
+      - name: f04
+        label: Paragraph — call (740) 382-9507 or message us on Facebook fo…
+        type: string
+      - name: f05
+        label: Paragraph — We meet at 193 E Church St in downtown Marion. C…
+        type: text
+      - name: f06
+        label: Link address — https://maps.google.com/?cid=9791307930493715862
+        type: string
+      - name: f07
+        label: Button text — Get directions
+        type: string
+      - name: f08
+        label: Small label — What to expect
+        type: string
+      - name: f09
+        label: Section title — Come as you are
+        type: string
+      - name: f10
+        label: Title — No dress code
+        type: string
+      - name: f11
+        label: Paragraph — Wear whatever you're comfortable in. We care abo…
+        type: string
+      - name: f12
+        label: Title — Worship & the Word
+        type: string
+      - name: f13
+        label: Paragraph — We sing, pray, and open the Bible together with…
+        type: string
+      - name: f14
+        label: Title — Real people
+        type: string
+      - name: f15
+        label: Paragraph — No one has it all together here. Ask questions,…
+        type: string
+    - name: s05
+      label: 'Section 5: Have a question before you come?'
+      type: object
+      fields:
+      - name: f01
+        label: Section title — Have a question before you come?
+        type: string
+      - name: f02
+        label: Button text — Contact us
+        type: string
+  - name: ministries
+    label: Ministries
+    type: file
+    path: content/ministries.json
+    format: json
+    fields:
+    - name: page
+      label: Page name and search description
+      type: object
+      fields:
+      - name: title
+        label: Browser tab name
+        type: string
+      - name: description
+        label: Search engine description
+        type: text
+    - name: s01
+      label: 'Section 1: Places to grow and belong.'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — ministries
+        type: string
+      - name: f02
+        label: Big title — Places to grow and belong.
+        type: string
+      - name: f03
+        label: Paragraph — Whatever your age or season of life, there's a p…
+        type: string
+    - name: s02
+      label: 'Section 2: Figure'
+      type: object
+      fields:
+      - name: f01
+        label: Photo — sunday-service.jpg
+        type: image
+      - name: f02
+        label: Photo description — A Sunday service at Be Ministries with the pasto…
+        type: string
+    - name: s03
+      label: 'Section 3: Sunday Church'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — all ages
+        type: string
+      - name: f02
+        label: Section title — Sunday Church
+        type: string
+      - name: f03
+        label: Paragraph — We believe God has created us to be something ve…
+        type: text
+      - name: f04
+        label: Paragraph — Sundays are for worship, prayer, and teaching fr…
+        type: text
+      - name: f05
+        label: Button text — plan your visit
+        type: string
+    - name: s04
+      label: 'Section 4: Every ministry'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — get involved
+        type: string
+      - name: f02
+        label: Section title — Every ministry
+        type: string
+      - name: f03
+        label: Photo — youth.jpg
+        type: image
+      - name: f04
+        label: Photo description — Be Youth students praying together in a circle
+        type: string
+      - name: f05
+        label: Paragraph — teens
+        type: string
+      - name: f06
+        label: Title — Be Youth
+        type: string
+      - name: f07
+        label: Paragraph — A community of teen disciples learning to follow…
+        type: string
+      - name: f08
+        label: Button text — see be youth →
+        type: string
+      - name: f09
+        label: Photo — team.jpg
+        type: image
+      - name: f10
+        label: Photo description — Be Panthers basketball players in a huddle with…
+        type: string
+      - name: f11
+        label: Paragraph — k–12 athletes
+        type: string
+      - name: f12
+        label: Title — Be Panthers
+        type: string
+      - name: f13
+        label: Paragraph — Homeschool and community athletics in a Christ-c…
+        type: string
+      - name: f14
+        label: Button text — meet the panthers →
+        type: string
+      - name: f15
+        label: Photo — outreach-meal.jpg
+        type: image
+      - name: f16
+        label: Photo description — Families sharing a meal together at Be Ministrie…
+        type: string
+      - name: f17
+        label: Paragraph — 6–8 month program
+        type: string
+      - name: f18
+        label: Title — Be Complete
+        type: string
+      - name: f19
+        label: Paragraph — A residential discipleship program that sets peo…
+        type: string
+      - name: f20
+        label: Button text — learn about be complete →
+        type: string
+      - name: f21
+        label: Photo — be-free.jpg
+        type: image
+      - name: f22
+        label: Photo description — A Be Free meeting with people seated in a circle
+        type: string
+      - name: f23
+        label: Paragraph — weekly meetings
+        type: string
+      - name: f24
+        label: Title — Be Free
+        type: string
+      - name: f25
+        label: Paragraph — Tired of the weight of this world? Be free in Ch…
+        type: string
+      - name: f26
+        label: Button text — ask about meeting times →
+        type: string
+      - name: f27
+        label: Photo — worship.jpg
+        type: image
+      - name: f28
+        label: Photo description — Worship team leading songs on a Sunday
+        type: string
+      - name: f29
+        label: Paragraph — james 5:16
+        type: string
+      - name: f30
+        label: Title — Confession
+        type: string
+      - name: f31
+        label: Paragraph — There is freedom when we no longer keep things a…
+        type: string
+      - name: f32
+        label: Button text — confess your sins →
+        type: string
+      - name: f33
+        label: Photo — saturday-luncheon.jpg
+        type: image
+      - name: f34
+        label: Photo description — Guests being served at the Saturday Luncheon
+        type: string
+      - name: f35
+        label: Paragraph — serving marion
+        type: string
+      - name: f36
+        label: Title — Outreach
+        type: string
+      - name: f37
+        label: Paragraph — Emergency housing, Saturday Luncheon, the Clothi…
+        type: string
+      - name: f38
+        label: Button text — see our outreach →
+        type: string
+    - name: s05
+      label: 'Section 5: You were made to be.'
+      type: object
+      fields:
+      - name: f01
+        label: Section title — You were made to be.
+        type: string
+      - name: f02
+        label: Button text — Join us Sunday
+        type: string
+  - name: youth
+    label: Be Youth
+    type: file
+    path: content/youth.json
+    format: json
+    fields:
+    - name: page
+      label: Page name and search description
+      type: object
+      fields:
+      - name: title
+        label: Browser tab name
+        type: string
+      - name: description
+        label: Search engine description
+        type: text
+    - name: s01
+      label: 'Section 1: be youth.'
+      type: object
+      fields:
+      - name: f01
+        label: Photo — youth.jpg
+        type: image
+      - name: f02
+        label: Photo description — Be Youth students praying together in a circle
+        type: string
+      - name: f03
+        label: Small label — be youth
+        type: string
+      - name: f04
+        label: Big title — be
+        type: string
+      - name: f05
+        label: Big title — youth.
+        type: string
+      - name: f06
+        label: Paragraph — A community of teen disciples in Marion, Ohio.
+        type: string
+      - name: f07
+        label: Button text — youth camp
+        type: string
+      - name: f08
+        label: Button text — youth sports
+        type: string
+    - name: s02
+      label: 'Section 2: All in for Him'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — our vision
+        type: string
+      - name: f02
+        label: Section title — All in for Him
+        type: string
+      - name: f03
+        label: Paragraph — Welcome to our community of teen disciples in Ma…
+        type: string
+      - name: f04
+        label: Paragraph — Our mission is to inspire and guide you to follo…
+        type: text
+      - name: f05
+        label: Paragraph — We are committed to walking beside you and helpi…
+        type: text
+      - name: f06
+        label: Paragraph — Our meetings are focused on edifying and encoura…
+        type: string
+      - name: f07
+        label: Button text — ask about meeting times
+        type: string
+    - name: s03
+      label: 'Section 3: Be Youth Camp'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — summer
+        type: string
+      - name: f02
+        label: Section title — Be Youth Camp
+        type: string
+      - name: f03
+        label: Paragraph — At our church, we are proud to offer a fulfillin…
+        type: text
+      - name: f04
+        label: Paragraph — Join us for an awesome experience filled with fa…
+        type: string
+      - name: f05
+        label: Button text — ask about camp
+        type: string
+      - name: f06
+        label: Photo — youth-camp.jpg
+        type: image
+      - name: f07
+        label: Photo description — Teens holding hands in a prayer circle on a gras…
+        type: string
+    - name: s04
+      label: 'Section 4: Follow Be Youth'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — youth socials
+        type: string
+      - name: f02
+        label: Section title — Follow Be Youth
+        type: string
+      - name: f03
+        label: Paragraph — Keep up with youth nights, camp and events.
+        type: string
+      - name: f04
+        label: Link address — https://instagram.com/be_church_marion
+        type: string
+      - name: f05
+        label: Button text — instagram
+        type: string
+      - name: f06
+        label: Link address — https://www.facebook.com/be.church.9
+        type: string
+      - name: f07
+        label: Button text — facebook
+        type: string
+    - name: s05
+      label: 'Section 5: Play for the Be Panthers.'
+      type: object
+      fields:
+      - name: f01
+        label: Section title — Play for the Be Panthers.
+        type: string
+      - name: f02
+        label: Button text — Youth sports
+        type: string
+      - name: f03
+        label: Button text — Get in touch
+        type: string
+  - name: youth_sports
+    label: Be Panthers
+    type: file
+    path: content/youth-sports.json
+    format: json
+    fields:
+    - name: page
+      label: Page name and search description
+      type: object
+      fields:
+      - name: title
+        label: Browser tab name
+        type: string
+      - name: description
+        label: Search engine description
+        type: text
+    - name: s01
+      label: 'Section 1: Join the Be Panthers.'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Be Panthers Youth Sports
+        type: string
+      - name: f02
+        label: Big title — Join the Be Panthers.
+        type: string
+      - name: f03
+        label: Paragraph — A homeschool and community-based athletics and a…
+        type: text
+      - name: f04
+        label: Button text — Sign up
+        type: string
+      - name: f05
+        label: Button text — Sports offered
+        type: string
+      - name: f06
+        label: Photo — panthers-logo.png
+        type: image
+      - name: f07
+        label: Photo description — The Be Panthers logo
+        type: string
+    - name: s02
+      label: 'Section 2: Open to homeschool, private school, and…'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Who can play
+        type: string
+      - name: f02
+        label: Section title — Open to homeschool, private school, and communit…
+        type: string
+      - name: f03
+        label: Paragraph — For students who want a Christ-centered team env…
+        type: string
+      - name: f04
+        label: List item — Christ-centered culture
+        type: string
+      - name: f05
+        label: List item — Competitive team opportunities at the local, sta…
+        type: string
+      - name: f06
+        label: List item — Leadership and character development
+        type: string
+      - name: f07
+        label: List item — Homeschool-friendly programs
+        type: string
+      - name: f08
+        label: List item — Opportunities for beginners through experienced…
+        type: string
+      - name: f09
+        label: Photo — team.jpg
+        type: image
+      - name: f10
+        label: Photo description — Be Panthers basketball players in a huddle with…
+        type: string
+    - name: s03
+      label: 'Section 3: Three seasons, six sports'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Sports offered
+        type: string
+      - name: f02
+        label: Section title — Three seasons, six sports
+        type: string
+      - name: f03
+        label: Photo — volleyball.jpg
+        type: image
+      - name: f04
+        label: Photo description — Volleyball on a gym floor
+        type: string
+      - name: f05
+        label: Title — Fall
+        type: string
+      - name: f06
+        label: Text — August – October
+        type: string
+      - name: f07
+        label: Bold text — Volleyball
+        type: string
+      - name: f08
+        label: List item — K–5 co-ed · Girls 6–12
+        type: string
+      - name: f09
+        label: Bold text — Cross Country
+        type: string
+      - name: f10
+        label: List item — K–12
+        type: string
+      - name: f11
+        label: Photo — cheer.jpg
+        type: image
+      - name: f12
+        label: Photo description — Blue cheer pom-poms at a basketball game
+        type: string
+      - name: f13
+        label: Title — Winter
+        type: string
+      - name: f14
+        label: Text — November – February
+        type: string
+      - name: f15
+        label: Bold text — Basketball
+        type: string
+      - name: f16
+        label: List item — K–12
+        type: string
+      - name: f17
+        label: Bold text — Cheer
+        type: string
+      - name: f18
+        label: List item — Girls K–12
+        type: string
+      - name: f19
+        label: Bold text — Bowling
+        type: string
+      - name: f20
+        label: List item — Grades 8–12
+        type: string
+      - name: f21
+        label: Photo — track.jpg
+        type: image
+      - name: f22
+        label: Photo description — Red running track
+        type: string
+      - name: f23
+        label: Title — Spring
+        type: string
+      - name: f24
+        label: Text — March – May
+        type: string
+      - name: f25
+        label: Bold text — Track & Field
+        type: string
+      - name: f26
+        label: List item — Grades 6–12
+        type: string
+    - name: s04
+      label: 'Section 4: Compete at the next level'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — State & national competition
+        type: string
+      - name: f02
+        label: Section title — Compete at the next level
+        type: string
+      - name: f03
+        label: Paragraph — Be Panthers teams compete against homeschool and…
+        type: text
+    - name: s05
+      label: 'Section 5: Ready to play?'
+      type: object
+      fields:
+      - name: f01
+        label: Section title — Ready to play?
+        type: string
+      - name: f02
+        label: Button text — Sign up
+        type: string
+      - name: f03
+        label: Button text — Coach or volunteer
+        type: string
+  - name: be_complete
+    label: Be Complete
+    type: file
+    path: content/be-complete.json
+    format: json
+    fields:
+    - name: page
+      label: Page name and search description
+      type: object
+      fields:
+      - name: title
+        label: Browser tab name
+        type: string
+      - name: description
+        label: Search engine description
+        type: text
+    - name: s01
+      label: 'Section 1: Be complete in Him.'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — be complete
+        type: string
+      - name: f02
+        label: Big title — Be complete in Him.
+        type: string
+      - name: f03
+        label: Paragraph — A 6–8 month discipleship program designed to imm…
+        type: text
+    - name: s02
+      label: 'Section 2: Making disciples of Christ'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — our purpose
+        type: string
+      - name: f02
+        label: Section title — Making disciples of Christ
+        type: string
+      - name: f03
+        label: Paragraph — The purpose of this ministry is to fulfill the c…
+        type: text
+      - name: f04
+        label: Button text — support
+        type: string
+      - name: f05
+        label: Button text — testimonies
+        type: string
+      - name: f06
+        label: Button text — apply or ask a question
+        type: string
+    - name: s03
+      label: 'Section 3: Four levels of restoration'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — the program
+        type: string
+      - name: f02
+        label: Section title — Four levels of restoration
+        type: string
+      - name: f03
+        label: Small label — level 1
+        type: string
+      - name: f04
+        label: Title — Reset
+        type: string
+      - name: f05
+        label: Paragraph — A complete reset of physical, mental, and spirit…
+        type: text
+      - name: f06
+        label: Small label — level 2
+        type: string
+      - name: f07
+        label: Title — A new life
+        type: string
+      - name: f08
+        label: Paragraph — An atmosphere is cultivated for the beginning st…
+        type: text
+      - name: f09
+        label: Small label — level 3
+        type: string
+      - name: f10
+        label: Title — Real life
+        type: string
+      - name: f11
+        label: Paragraph — The opportunity to start implementing and experi…
+        type: text
+      - name: f12
+        label: Small label — level 4
+        type: string
+      - name: f13
+        label: Title — Self-sufficiency
+        type: string
+      - name: f14
+        label: Paragraph — Focused on pursuing and gaining self-sufficiency…
+        type: text
+    - name: s04
+      label: 'Section 4: Be Complete stories'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — testimonies
+        type: string
+      - name: f02
+        label: Section title — Be Complete stories
+        type: string
+      - name: f03
+        label: Title — Christian Miniard's testimony
+        type: string
+      - name: f04
+        label: Text — video coming soon
+        type: string
+      - name: f05
+        label: Title — Kyle Cordle's testimony
+        type: string
+      - name: f06
+        label: Text — video coming soon
+        type: string
+      - name: f07
+        label: Title — Sarah Miniard's testimony
+        type: string
+      - name: f08
+        label: Text — video coming soon
+        type: string
+    - name: s05
+      label: 'Section 5: Help someone be complete.'
+      type: object
+      fields:
+      - name: f01
+        label: Section title — Help someone be complete.
+        type: string
+      - name: f02
+        label: Button text — Support Be Complete
+        type: string
+      - name: f03
+        label: Button text — More stories
+        type: string
+  - name: confession
+    label: Confession
+    type: file
+    path: content/confession.json
+    format: json
+    fields:
+    - name: page
+      label: Page name and search description
+      type: object
+      fields:
+      - name: title
+        label: Browser tab name
+        type: string
+      - name: description
+        label: Search engine description
+        type: text
+    - name: s01
+      label: 'Section 1: Confess your sins.'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — confession
+        type: string
+      - name: f02
+        label: Big title — Confess your sins.
+        type: string
+      - name: f03
+        label: Paragraph — We believe there is great power in confessing ou…
+        type: string
+    - name: s02
+      label: 'Section 2: Figure'
+      type: object
+      fields:
+      - name: f01
+        label: Photo — sunday-service.jpg
+        type: image
+      - name: f02
+        label: Photo description — A Sunday service at Be Ministries with the pasto…
+        type: string
+    - name: s03
+      label: 'Section 3: You don''t have to carry it alone'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — bring it into the light
+        type: string
+      - name: f02
+        label: Section title — You don't have to carry it alone
+        type: string
+      - name: f03
+        label: Paragraph — There is freedom that comes when we no longer ke…
+        type: text
+      - name: f04
+        label: Paragraph — We want to give you an opportunity to do that ri…
+        type: text
+      - name: f05
+        label: Paragraph — We would love to pray for you, encourage you, an…
+        type: text
+    - name: s04
+      label: 'Section 4: "Therefore, confess your sins to one ano…'
+      type: object
+      fields:
+      - name: f01
+        label: Section title — "Therefore, confess your sins to one another and…
+        type: text
+      - name: f02
+        label: Paragraph — james 5:16
+        type: string
+    - name: s05
+      label: 'Section 5: Share what''s on your heart'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — confess
+        type: string
+      - name: f02
+        label: Section title — Share what's on your heart
+        type: string
+      - name: f03
+        label: Link address — contact.html
+        type: string
+      - name: f04
+        label: Button text — confess
+        type: string
+      - name: f05
+        label: Paragraph — Prefer to talk with someone? Call (740) 382-9507…
+        type: string
+  - name: outreach
+    label: Outreach
+    type: file
+    path: content/outreach.json
+    format: json
+    fields:
+    - name: page
+      label: Page name and search description
+      type: object
+      fields:
+      - name: title
+        label: Browser tab name
+        type: string
+      - name: description
+        label: Search engine description
+        type: text
+    - name: s01
+      label: 'Section 1: Loving Marion, one neighbor at a time.'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Community outreach
+        type: string
+      - name: f02
+        label: Big title — Loving Marion, one neighbor at a time.
+        type: string
+      - name: f03
+        label: Paragraph — Our church provides services and seeks to meet t…
+        type: text
+    - name: s02
+      label: 'Section 2: A home when it''s needed most'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Emergency housing
+        type: string
+      - name: f02
+        label: Section title — A home when it's needed most
+        type: string
+      - name: f03
+        label: Paragraph — For over 20 years Be Ministries has accepted and…
+        type: text
+      - name: f04
+        label: Paragraph — We are currently the only shelter program in a s…
+        type: text
+      - name: f05
+        label: Photo — greenhouse-house.jpg
+        type: image
+      - name: f06
+        label: Photo description — The Greenhouse Homeless Shelter, a brick house i…
+        type: string
+      - name: f07
+        label: Bold text — The Greenhouse Homeless Shelter
+        type: string
+      - name: f08
+        label: Paragraph — is under new construction so we can house more p…
+        type: string
+      - name: f09
+        label: Button text — About the Greenhouse
+        type: string
+      - name: f10
+        label: Button text — Read their stories
+        type: string
+    - name: s03
+      label: 'Section 3: Ways we serve'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Programs
+        type: string
+      - name: f02
+        label: Section title — Ways we serve
+        type: string
+      - name: f03
+        label: Photo — outreach-meal.jpg
+        type: image
+      - name: f04
+        label: Photo description — Families sharing a meal together at Be Ministrie…
+        type: string
+      - name: f05
+        label: Title — Be Complete
+        type: string
+      - name: f06
+        label: Paragraph — A residential program developed to help those wi…
+        type: text
+      - name: f07
+        label: Button text — More info →
+        type: string
+      - name: f08
+        label: Photo — be-free.jpg
+        type: image
+      - name: f09
+        label: Photo description — A Be Free meeting with people seated in a circle
+        type: string
+      - name: f10
+        label: Title — Be Free
+        type: string
+      - name: f11
+        label: Paragraph — Tired of the weight of this world? Be free in Ch…
+        type: string
+      - name: f12
+        label: Button text — Ask about meeting times →
+        type: string
+      - name: f13
+        label: Photo — saturday-luncheon.jpg
+        type: image
+      - name: f14
+        label: Photo description — Guests being served at the Saturday Luncheon
+        type: string
+      - name: f15
+        label: Text — Since 2001
+        type: string
+      - name: f16
+        label: Title — Saturday Luncheon
+        type: string
+      - name: f17
+        label: Paragraph — Shortly after we started the church in 2001, we…
+        type: text
+      - name: f18
+        label: Photo — clothing-locker.jpg
+        type: image
+      - name: f19
+        label: Photo description — Racks of donated clothing in the Clothing Locker
+        type: string
+      - name: f20
+        label: Title — Clothing Locker
+        type: string
+      - name: f21
+        label: Paragraph — Through donations from the church and community,…
+        type: text
+      - name: f22
+        label: Link address — https://www.facebook.com/be.church.9
+        type: string
+      - name: f23
+        label: Button text — Follow on Facebook →
+        type: string
+      - name: f24
+        label: Photo — food-pantry.jpg
+        type: image
+      - name: f25
+        label: Photo description — Donated bread and food on display for the commun…
+        type: string
+      - name: f26
+        label: Title — Food Pantry
+        type: string
+      - name: f27
+        label: Paragraph — While we work toward a full food pantry, we rece…
+        type: text
+      - name: f28
+        label: Photo — team.jpg
+        type: image
+      - name: f29
+        label: Photo description — Be Panthers basketball players in a huddle with…
+        type: string
+      - name: f30
+        label: Title — Sports
+        type: string
+      - name: f31
+        label: Paragraph — Be Panthers gives homeschool, private school, an…
+        type: text
+      - name: f32
+        label: Button text — Meet the Panthers →
+        type: string
+    - name: s04
+      label: 'Section 4: Need help, or want to help?'
+      type: object
+      fields:
+      - name: f01
+        label: Section title — Need help, or want to help?
+        type: string
+      - name: f02
+        label: Button text — Contact us
+        type: string
+      - name: f03
+        label: Button text — Give
+        type: string
+  - name: greenhouse
+    label: The Greenhouse
+    type: file
+    path: content/greenhouse.json
+    format: json
+    fields:
+    - name: page
+      label: Page name and search description
+      type: object
+      fields:
+      - name: title
+        label: Browser tab name
+        type: string
+      - name: description
+        label: Search engine description
+        type: text
+    - name: s01
+      label: 'Section 1: Restoring lives, one home at a time.'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — The Greenhouse Homeless Shelter
+        type: string
+      - name: f02
+        label: Big title — Restoring lives, one home at a time.
+        type: string
+      - name: f03
+        label: Paragraph — Housing, guidance and prayer for homeless men in…
+        type: text
+      - name: f04
+        label: Button text — Donate now
+        type: string
+      - name: f05
+        label: Button text — Testimonials
+        type: string
+      - name: f06
+        label: Photo — greenhouse-logo.jpg
+        type: image
+      - name: f07
+        label: Photo description — The Greenhouse Homeless Shelter logo
+        type: string
+    - name: s02
+      label: 'Section 2: Standing in the gap since our first shel…'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Who we are
+        type: string
+      - name: f02
+        label: Section title — Standing in the gap since our first shelter
+        type: string
+      - name: f03
+        label: Paragraph — At Be Ministries, we believe that God has create…
+        type: text
+      - name: f04
+        label: Paragraph — Our men's shelter in Marion, Ohio, offers housin…
+        type: text
+      - name: f05
+        label: Paragraph — For over 21 years, we have faithfully served the…
+        type: text
+      - name: f06
+        label: Photo — greenhouse-house.jpg
+        type: image
+      - name: f07
+        label: Photo description — The Greenhouse Homeless Shelter, a brick house i…
+        type: string
+    - name: s03
+      label: 'Section 3: Building safe, supportive homes'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Our vision
+        type: string
+      - name: f02
+        label: Section title — Building safe, supportive homes
+        type: string
+      - name: f03
+        label: Paragraph — We believe God can restore anyone, and we are co…
+        type: text
+      - name: f04
+        label: Paragraph — Unfortunately, with new laws limiting residentia…
+        type: text
+      - name: f05
+        label: Small label — Phase one
+        type: string
+      - name: f06
+        label: Text — $80,000
+        type: string
+      - name: f07
+        label: Title — A new shelter on our current property
+        type: string
+      - name: f08
+        label: Paragraph — Help us build a new shelter that will house 5 ho…
+        type: text
+      - name: f09
+        label: Small label — Phase two
+        type: string
+      - name: f10
+        label: Text — $100,000
+        type: string
+      - name: f11
+        label: Title — Housing for women and children
+        type: string
+      - name: f12
+        label: Paragraph — We plan to purchase additional lots and construc…
+        type: text
+      - name: f13
+        label: Small label — Long-term vision
+        type: string
+      - name: f14
+        label: Section title — A network of shelters
+        type: string
+      - name: f15
+        label: Paragraph — Our goal is to create a network of safe, support…
+        type: text
+      - name: f16
+        label: Paragraph — Together, these spaces will provide not only a r…
+        type: text
+    - name: s04
+      label: 'Section 4: Building hope. Changing lives.'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Sponsorship
+        type: string
+      - name: f02
+        label: Section title — Building hope. Changing lives.
+        type: string
+      - name: f03
+        label: Paragraph — For over 20 years, Be Ministries has invested in…
+        type: text
+      - name: f04
+        label: Paragraph — Now we're preparing for the future with new shel…
+        type: text
+      - name: f05
+        label: Title — Corporate Sponsor
+        type: string
+      - name: f06
+        label: Text — $10,000 and up
+        type: string
+      - name: f07
+        label: List item — Prominent recognition on Be Ministries' website…
+        type: string
+      - name: f08
+        label: List item — Featured logo placement on event and facility si…
+        type: string
+      - name: f09
+        label: List item — Public acknowledgment in community updates and p…
+        type: string
+      - name: f10
+        label: List item — Opportunity to partner directly in capital proje…
+        type: string
+      - name: f11
+        label: Title — Business Sponsor
+        type: string
+      - name: f12
+        label: Text — $5,000–$9,999
+        type: string
+      - name: f13
+        label: List item — Recognition on Be Ministries' website and select…
+        type: string
+      - name: f14
+        label: List item — Logo placement on the shelter sponsor wall or pr…
+        type: string
+      - name: f15
+        label: List item — Acknowledgment in newsletters and donor communic…
+        type: string
+      - name: f16
+        label: Title — Personal Sponsor
+        type: string
+      - name: f17
+        label: Text — Up to $4,999
+        type: string
+      - name: f18
+        label: List item — Name recognition on Be Ministries' website donor…
+        type: string
+      - name: f19
+        label: List item — Acknowledgment in the annual impact report
+        type: string
+      - name: f20
+        label: List item — Direct updates on shelter progress and impact st…
+        type: string
+    - name: s05
+      label: 'Section 5: Help build the next Greenhouse.'
+      type: object
+      fields:
+      - name: f01
+        label: Section title — Help build the next Greenhouse.
+        type: string
+      - name: f02
+        label: Button text — Donate now
+        type: string
+      - name: f03
+        label: Button text — Become a sponsor
+        type: string
+  - name: testimonials
+    label: Testimonials
+    type: file
+    path: content/testimonials.json
+    format: json
+    fields:
+    - name: page
+      label: Page name and search description
+      type: object
+      fields:
+      - name: title
+        label: Browser tab name
+        type: string
+      - name: description
+        label: Search engine description
+        type: text
+    - name: s01
+      label: 'Section 1: Stories of God''s restoration.'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Testimonials
+        type: string
+      - name: f02
+        label: Big title — Stories of God's restoration.
+        type: string
+      - name: f03
+        label: Paragraph — We have watched God transform life after life th…
+        type: text
+    - name: s02
+      label: 'Section 2: Section'
+      type: object
+      fields:
+      - name: f01
+        label: Photo — kris.jpg
+        type: image
+      - name: f02
+        label: Photo description — Kris with his wife and children
+        type: string
+      - name: f03
+        label: Paragraph — Ever been young and dumb? Yeah, me too. As a you…
+        type: text
+      - name: f04
+        label: Paragraph — Were it not for the availability, accountability…
+        type: text
+      - name: f05
+        label: Name — – Kris
+        type: string
+      - name: f06
+        label: Photo — mike.jpg
+        type: image
+      - name: f07
+        label: Photo description — Mike standing in front of the Be Ministries sign
+        type: string
+      - name: f08
+        label: Paragraph — Be Ministries, and specifically the Greenhouse S…
+        type: text
+      - name: f09
+        label: Paragraph — Has my life changed? Thank God it has, but His g…
+        type: text
+      - name: f10
+        label: Name — – Mike
+        type: string
+      - name: f11
+        label: Photo — richard.jpg
+        type: image
+      - name: f12
+        label: Photo description — Richard standing in front of the Be Ministries s…
+        type: string
+      - name: f13
+        label: Paragraph — I came to the Greenhouse in November 2014 a lost…
+        type: text
+      - name: f14
+        label: Paragraph — As the weeks and months passed, God was slowly c…
+        type: text
+      - name: f15
+        label: Name — – Richard
+        type: string
+      - name: f16
+        label: Photo — angie.jpg
+        type: image
+      - name: f17
+        label: Photo description — Angie with her husband and children
+        type: string
+      - name: f18
+        label: Paragraph — As a young adult, I suddenly lost my housing and…
+        type: text
+      - name: f19
+        label: Paragraph — That was when our church opened a women's shelte…
+        type: text
+      - name: f20
+        label: Paragraph — During my stay, I kept working and even started…
+        type: text
+      - name: f21
+        label: Paragraph — Now, more than 20 years later, I'm still part of…
+        type: text
+      - name: f22
+        label: Paragraph — I can't wait to see our church open its doors on…
+        type: text
+      - name: f23
+        label: Name — – Angie
+        type: string
+      - name: f24
+        label: Photo — phil.jpg
+        type: image
+      - name: f25
+        label: Photo description — Phil with his family
+        type: string
+      - name: f26
+        label: Paragraph — I was living a double-minded life. God did what…
+        type: text
+      - name: f27
+        label: Paragraph — So I went back to the church and told Mike, I'm…
+        type: text
+      - name: f28
+        label: Name — – Phil
+        type: string
+    - name: s03
+      label: 'Section 3: Help write the next story.'
+      type: object
+      fields:
+      - name: f01
+        label: Section title — Help write the next story.
+        type: string
+      - name: f02
+        label: Button text — Support the Greenhouse
+        type: string
+      - name: f03
+        label: Button text — Donate
+        type: string
+  - name: sermons
+    label: Sermons
+    type: file
+    path: content/sermons.json
+    format: json
+    fields:
+    - name: page
+      label: Page name and search description
+      type: object
+      fields:
+      - name: title
+        label: Browser tab name
+        type: string
+      - name: description
+        label: Search engine description
+        type: text
+    - name: s01
+      label: 'Section 1: Missed a Sunday?'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Sermons
+        type: string
+      - name: f02
+        label: Big title — Missed a Sunday?
+        type: string
+      - name: f03
+        label: Paragraph — Catch up on recent messages any time, and share…
+        type: string
+    - name: s02
+      label: 'Section 2: Joy of the Lord Is My Strength'
+      type: object
+      fields:
+      - name: f01
+        label: Link address — https://www.youtube.com/user/TheBeChurch
+        type: string
+      - name: f02
+        label: Small label — Featured on YouTube
+        type: string
+      - name: f03
+        label: Section title — Joy of the Lord Is My Strength
+        type: string
+      - name: f04
+        label: Paragraph — For a complete library of sermons and worship so…
+        type: string
+    - name: s03
+      label: 'Section 3: Watch past messages'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — YouTube
+        type: string
+      - name: f02
+        label: Section title — Watch past messages
+        type: string
+      - name: f03
+        label: Paragraph — Our full sermon library lives on our YouTube cha…
+        type: string
+      - name: f04
+        label: Link address — https://www.youtube.com/user/TheBeChurch
+        type: string
+      - name: f05
+        label: Button text — Open YouTube
+        type: string
+      - name: f06
+        label: Small label — Facebook
+        type: string
+      - name: f07
+        label: Section title — Follow along all week
+        type: string
+      - name: f08
+        label: Paragraph — Updates, events, and encouragement between Sunda…
+        type: string
+      - name: f09
+        label: Link address — https://www.facebook.com/be.church.9
+        type: string
+      - name: f10
+        label: Button text — Open Facebook
+        type: string
+    - name: s04
+      label: 'Section 4: Hear it in person this Sunday.'
+      type: object
+      fields:
+      - name: f01
+        label: Section title — Hear it in person this Sunday.
+        type: string
+      - name: f02
+        label: Button text — Plan your visit
+        type: string
+  - name: give
+    label: Give
+    type: file
+    path: content/give.json
+    format: json
+    fields:
+    - name: page
+      label: Page name and search description
+      type: object
+      fields:
+      - name: title
+        label: Browser tab name
+        type: string
+      - name: description
+        label: Search engine description
+        type: text
+    - name: s01
+      label: 'Section 1: Your generosity reaches Marion.'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Give
+        type: string
+      - name: f02
+        label: Big title — Your generosity reaches Marion.
+        type: string
+      - name: f03
+        label: Paragraph — Every gift helps us share the love of Jesus with…
+        type: string
+    - name: s02
+      label: 'Section 2: What your gift supports'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Where it goes
+        type: string
+      - name: f02
+        label: Section title — What your gift supports
+        type: string
+      - name: f03
+        label: Title — Church & youth
+        type: string
+      - name: f04
+        label: Paragraph — Sunday worship, teaching, and our youth ministry…
+        type: string
+      - name: f05
+        label: Title — Be Panthers
+        type: string
+      - name: f06
+        label: Paragraph — Keeping youth sports accessible for Marion kids.
+        type: string
+      - name: f07
+        label: Title — The Greenhouse
+        type: string
+      - name: f08
+        label: Paragraph — Emergency housing and new shelters for men, wome…
+        type: string
+      - name: f09
+        label: Small label — Ways to give
+        type: string
+      - name: f10
+        label: Section title — How to give
+        type: string
+      - name: f11
+        label: Link address — contact.html
+        type: string
+      - name: f12
+        label: Title — Tithes & Offerings
+        type: string
+      - name: f13
+        label: Paragraph — Support the life and ministry of the church.
+        type: string
+      - name: f14
+        label: Button text — Give →
+        type: string
+      - name: f15
+        label: Link address — contact.html
+        type: string
+      - name: f16
+        label: Title — Be Complete
+        type: string
+      - name: f17
+        label: Paragraph — Our residential program for people overcoming li…
+        type: string
+      - name: f18
+        label: Button text — Give →
+        type: string
+      - name: f19
+        label: Link address — contact.html
+        type: string
+      - name: f20
+        label: Title — Donations
+        type: string
+      - name: f21
+        label: Paragraph — General gifts for outreach, sports and the needs…
+        type: string
+      - name: f22
+        label: Button text — Give →
+        type: string
+      - name: f23
+        label: Link address — greenhouse.html
+        type: string
+      - name: f24
+        label: Title — Greenhouse Shelter Project
+        type: string
+      - name: f25
+        label: Paragraph — Help build new shelters for men, women and famil…
+        type: string
+      - name: f26
+        label: Button text — Give →
+        type: string
+      - name: f27
+        label: 'Bold text — In person:'
+        type: string
+      - name: f28
+        label: Paragraph — give during any Sunday service.
+        type: string
+      - name: f29
+        label: 'Bold text — By mail:'
+        type: string
+      - name: f30
+        label: Paragraph — Be Ministries, 193 E Church St, Marion, OH 43302…
+        type: string
+    - name: s03
+      label: 'Section 3: Questions about giving?'
+      type: object
+      fields:
+      - name: f01
+        label: Section title — Questions about giving?
+        type: string
+      - name: f02
+        label: Button text — Contact us
+        type: string
+  - name: contact
+    label: Contact
+    type: file
+    path: content/contact.json
+    format: json
+    fields:
+    - name: page
+      label: Page name and search description
+      type: object
+      fields:
+      - name: title
+        label: Browser tab name
+        type: string
+      - name: description
+        label: Search engine description
+        type: text
+    - name: s01
+      label: 'Section 1: Come see us.'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Contact
+        type: string
+      - name: f02
+        label: Big title — Come see us.
+        type: string
+      - name: f03
+        label: Paragraph — Questions about Sundays, youth, sports or the sh…
+        type: text
+    - name: s02
+      label: 'Section 2: We''d love to hear from you.'
+      type: object
+      fields:
+      - name: f01
+        label: Small label — Be Ministries
+        type: string
+      - name: f02
+        label: Section title — We'd love to hear from you.
+        type: string
+      - name: f03
+        label: Label — Address
+        type: string
+      - name: f04
+        label: Link address — https://maps.google.com/?cid=9791307930493715862
+        type: string
+      - name: f05
+        label: Link text — 193 E Church St
+        type: string
+      - name: f06
+        label: Link text — Marion, OH 43302
+        type: string
+      - name: f07
+        label: Label — Phone
+        type: string
+      - name: f08
+        label: Link text — (740) 382-9507
+        type: string
+      - name: f09
+        label: Label — Email
+        type: string
+      - name: f10
+        label: Link text — be@be-church.com
+        type: string
+      - name: f11
+        label: Label — Follow
+        type: string
+      - name: f12
+        label: Link address — https://instagram.com/be_church_marion
+        type: string
+      - name: f13
+        label: Link text — Instagram
+        type: string
+      - name: f14
+        label: Link address — https://www.facebook.com/be.church.9
+        type: string
+      - name: f15
+        label: Link text — Facebook
+        type: string
+      - name: f16
+        label: Link address — https://www.youtube.com/user/TheBeChurch
+        type: string
+      - name: f17
+        label: Link text — YouTube
+        type: string
+- name: site
+  label: Every page (header, footer, slogan)
+  type: file
+  path: content/site.json
+  format: json
+  fields:
+  - name: header
+    label: Top bar and menu
+    type: object
+    fields:
+    - name: f01
+      label: Photo description — Be Ministries logo
+      type: string
+    - name: f02
+      label: Photo description — Be Ministries logo
+      type: string
+    - name: f03
+      label: Link text — Be Ministries
+      type: string
+    - name: f04
+      label: Link text — Visit
+      type: string
+    - name: f05
+      label: Link text — Ministries
+      type: string
+    - name: f06
+      label: Link text — Youth
+      type: string
+    - name: f07
+      label: Link text — Outreach
+      type: string
+    - name: f08
+      label: Link text — Greenhouse
+      type: string
+    - name: f09
+      label: Link text — Sermons
+      type: string
+    - name: f10
+      label: Link text — Contact
+      type: string
+    - name: f11
+      label: Link text — Give
+      type: string
+    - name: f12
+      label: Text — Menu
+      type: string
+    - name: f13
+      label: Link text — Home
+      type: string
+    - name: f14
+      label: Link text — Visit
+      type: string
+    - name: f15
+      label: Link text — Ministries
+      type: string
+    - name: f16
+      label: Link text — Be Youth
+      type: string
+    - name: f17
+      label: Link text — Be Panthers
+      type: string
+    - name: f18
+      label: Link text — Be Complete
+      type: string
+    - name: f19
+      label: Link text — Confession
+      type: string
+    - name: f20
+      label: Link text — Outreach
+      type: string
+    - name: f21
+      label: Link text — Greenhouse
+      type: string
+    - name: f22
+      label: Link text — Testimonials
+      type: string
+    - name: f23
+      label: Link text — Sermons
+      type: string
+    - name: f24
+      label: Link text — Contact
+      type: string
+    - name: f25
+      label: Link text — Give
+      type: string
+  - name: visit
+    label: Visit bar (address, Sundays, phone) on Home and Plan a Visit
+    type: object
+    fields:
+    - name: f01
+      label: Small label — Where
+      type: string
+    - name: f02
+      label: Text — 193 E Church St
+      type: string
+    - name: f03
+      label: Detail — Marion, OH 43302
+      type: string
+    - name: f04
+      label: Small label — Sundays
+      type: string
+    - name: f05
+      label: Text — Worship service
+      type: string
+    - name: f06
+      label: Detail — Call or message us for this week's times
+      type: string
+    - name: f07
+      label: Small label — Questions?
+      type: string
+    - name: f08
+      label: Text — (740) 382-9507
+      type: string
+    - name: f09
+      label: Detail — be@be-church.com
+      type: string
+  - name: slogan
+    label: Slogan band (bottom of every page)
+    type: object
+    fields:
+    - name: f01
+      label: Section title — you were
+      type: string
+    - name: f02
+      label: Section title — made
+      type: string
+    - name: f03
+      label: Section title — to be.
+      type: string
+    - name: f04
+      label: Paragraph — be ministries · 193 e church st · marion, ohio
+      type: string
+  - name: footer
+    label: Footer
+    type: object
+    fields:
+    - name: f01
+      label: Paragraph — 193 E Church St, Marion, OH 43302
+      type: string
+    - name: f02
+      label: Paragraph — (740) 382-9507 · be@be-church.com
+      type: string
+    - name: f03
+      label: Text — quick links
+      type: string
+    - name: f04
+      label: Link text — Plan a visit
+      type: string
+    - name: f05
+      label: Link text — Ministries
+      type: string
+    - name: f06
+      label: Link text — Be Youth
+      type: string
+    - name: f07
+      label: Link text — Be Complete
+      type: string
+    - name: f08
+      label: Link text — Confession
+      type: string
+    - name: f09
+      label: Link text — Sermons
+      type: string
+    - name: f10
+      label: Link text — Give
+      type: string
+    - name: f11
+      label: Text — community
+      type: string
+    - name: f12
+      label: Link text — Be Panthers
+      type: string
+    - name: f13
+      label: Link text — Outreach programs
+      type: string
+    - name: f14
+      label: Link text — The Greenhouse
+      type: string
+    - name: f15
+      label: Link text — Testimonials
+      type: string
+    - name: f16
+      label: Link text — Contact
+      type: string
+    - name: f17
+      label: Link address — https://instagram.com/be_church_marion
+      type: string
+    - name: f18
+      label: Link text — Instagram
+      type: string
+    - name: f19
+      label: Text — ©
+      type: string
+    - name: f20
+      label: Text — Be Ministries · Marion, Ohio
+      type: string
+    - name: f21
+      label: Text — You were made to be.
+      type: string
