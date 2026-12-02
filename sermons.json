@@ -1,0 +1,33 @@
+{
+  "page": {
+    "title": "Sermons · Be Ministries",
+    "description": "Watch recent sermons from Be Ministries on YouTube and Facebook."
+  },
+  "s01": {
+    "f01": "Sermons",
+    "f02": "Missed a Sunday?",
+    "f03": "Catch up on recent messages any time, and share them with someone who needs to hear it."
+  },
+  "s02": {
+    "f01": "https://www.youtube.com/user/TheBeChurch",
+    "f02": "Featured on YouTube",
+    "f03": "Joy of the Lord Is My Strength",
+    "f04": "For a complete library of sermons and worship songs, visit TheBeChurch on YouTube."
+  },
+  "s03": {
+    "f01": "YouTube",
+    "f02": "Watch past messages",
+    "f03": "Our full sermon library lives on our YouTube channel.",
+    "f04": "https://www.youtube.com/user/TheBeChurch",
+    "f05": "Open YouTube",
+    "f06": "Facebook",
+    "f07": "Follow along all week",
+    "f08": "Updates, events, and encouragement between Sundays.",
+    "f09": "https://www.facebook.com/be.church.9",
+    "f10": "Open Facebook"
+  },
+  "s04": {
+    "f01": "Hear it in person this Sunday.",
+    "f02": "Plan your visit"
+  }
+}

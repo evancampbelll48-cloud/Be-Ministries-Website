@@ -1,0 +1,26 @@
+(function () {
+  var y = document.getElementById('yr'); if (y) y.textContent = new Date().getFullYear();
+
+  // Sermon player: paste any YouTube video link into the editor and it plays right on the page.
+  function videoId(url) {
+    var m = String(url || '').match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/live\/|\/shorts\/)([A-Za-z0-9_-]{11})/);
+    return m ? m[1] : null;
+  }
+  document.querySelectorAll('a.player').forEach(function (p) {
+    var id = videoId(p.getAttribute('href'));
+    if (!id) return;                         // a channel link just opens YouTube
+        var img = p.querySelector('img');
+    if (img) {
+      var local = img.getAttribute('src');
+      img.onerror = function () { img.onerror = null; img.src = local; };
+      img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
+    }
+    p.addEventListener('click', function (e) {
+      e.preventDefault();
+      var box = document.createElement('div');
+      box.className = 'player on';
+      box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0" title="Latest sermon" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+      p.replaceWith(box);
+    });
+  });
+})();

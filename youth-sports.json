@@ -1,0 +1,65 @@
+{
+  "page": {
+    "title": "Be Panthers · Be Ministries",
+    "description": "Be Panthers: homeschool and community athletics in Marion, Ohio. Volleyball, cross country, basketball, cheer, bowling, and track and field."
+  },
+  "s01": {
+    "f01": "Be Panthers Youth Sports",
+    "f02": "Join the Be Panthers.",
+    "f03": "A homeschool and community-based athletics and arts program serving families throughout the Marion area. Students don't have to choose between homeschooling and playing sports, theater, and team activities.",
+    "f04": "Sign up",
+    "f05": "Sports offered",
+    "f06": "/img/panthers-logo.png",
+    "f07": "The Be Panthers logo"
+  },
+  "s02": {
+    "f01": "Who can play",
+    "f02": "Open to homeschool, private school, and community athletes",
+    "f03": "For students who want a Christ-centered team environment.",
+    "f04": "Christ-centered culture",
+    "f05": "Competitive team opportunities at the local, state and national level",
+    "f06": "Leadership and character development",
+    "f07": "Homeschool-friendly programs",
+    "f08": "Opportunities for beginners through experienced athletes",
+    "f09": "/img/team.jpg",
+    "f10": "Be Panthers basketball players in a huddle with their coach"
+  },
+  "s03": {
+    "f01": "Sports offered",
+    "f02": "Three seasons, six sports",
+    "f03": "/img/volleyball.jpg",
+    "f04": "Volleyball on a gym floor",
+    "f05": "Fall",
+    "f06": "August – October",
+    "f07": "Volleyball",
+    "f08": "K–5 co-ed · Girls 6–12",
+    "f09": "Cross Country",
+    "f10": "K–12",
+    "f11": "/img/cheer.jpg",
+    "f12": "Blue cheer pom-poms at a basketball game",
+    "f13": "Winter",
+    "f14": "November – February",
+    "f15": "Basketball",
+    "f16": "K–12",
+    "f17": "Cheer",
+    "f18": "Girls K–12",
+    "f19": "Bowling",
+    "f20": "Grades 8–12",
+    "f21": "/img/track.jpg",
+    "f22": "Red running track",
+    "f23": "Spring",
+    "f24": "March – May",
+    "f25": "Track & Field",
+    "f26": "Grades 6–12"
+  },
+  "s04": {
+    "f01": "State & national competition",
+    "f02": "Compete at the next level",
+    "f03": "Be Panthers teams compete against homeschool and Christian schools across Ohio through the ICSO athletic conference, with opportunities to compete in state championship tournaments and national-level competition through the NCSAA."
+  },
+  "s05": {
+    "f01": "Ready to play?",
+    "f02": "Sign up",
+    "f03": "Coach or volunteer"
+  }
+}
