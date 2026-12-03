@@ -1,0 +1,13 @@
+// Tells Cloudflare how to publish the Be Ministries website:
+// run build.py first, then put the finished "site" folder online.
+{
+  "name": "be-ministries",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": true,
+  "build": {
+    "command": "python3 build.py"
+  },
+  "assets": {
+    "directory": "./site"
+  }
+}
