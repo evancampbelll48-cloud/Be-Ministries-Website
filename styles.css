@@ -627,3 +627,10 @@ main:has(.home-hero) + .statement { display: none; }
   .home-links a:nth-child(2) { top: max(7%, calc(50% - 20vw - 165px)); right: 0; left: auto; }
   .home-links a:nth-child(3) { top: max(14%, calc(50% - 20vw - 108px)); left: 20%; }
 }
+
+/* Be Complete testimony videos */
+.tier a.player { display: block; color: #fff; }
+.tier a.player img { opacity: .5; }
+.tier .play-btn { width: 64px; }
+.tier .play-btn span { border-left-width: 19px; border-top-width: 12px; border-bottom-width: 12px; margin-left: 5px; }
+.tier .player.on { aspect-ratio: 16 / 9; }
