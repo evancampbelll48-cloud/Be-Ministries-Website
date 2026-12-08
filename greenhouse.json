@@ -10,7 +10,9 @@
     "f04": "Donate now",
     "f05": "Testimonials",
     "f06": "/img/greenhouse-logo.jpg",
-    "f07": "The Greenhouse Homeless Shelter logo"
+    "f07": "The Greenhouse Homeless Shelter logo",
+    "l01": "give.html",
+    "l02": "testimonials.html"
   },
   "s02": {
     "f01": "Who we are",
@@ -64,6 +66,8 @@
   "s05": {
     "f01": "Help build the next Greenhouse.",
     "f02": "Donate now",
-    "f03": "Become a sponsor"
+    "f03": "Become a sponsor",
+    "l01": "give.html",
+    "l02": "contact.html"
   }
 }

@@ -14,7 +14,9 @@
     "f03": "The purpose of this ministry is to fulfill the call Christ gave us to make disciples by being witnesses of Him to all. When someone comes to Christ and follows Him with all their heart, body, soul, and strength, God will add all the other things He intended for them. With His work in one's life, emotional, physical and spiritual transformation is manifest.",
     "f04": "support",
     "f05": "testimonies",
-    "f06": "apply or ask a question"
+    "f06": "apply or ask a question",
+    "l01": "give.html",
+    "l02": "contact.html"
   },
   "s03": {
     "f01": "the program",
@@ -45,6 +47,8 @@
   "s05": {
     "f01": "Help someone be complete.",
     "f02": "Support Be Complete",
-    "f03": "More stories"
+    "f03": "More stories",
+    "l01": "give.html",
+    "l02": "testimonials.html"
   }
 }

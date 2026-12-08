@@ -11,7 +11,8 @@
     "f05": "youth.",
     "f06": "A community of teen disciples in Marion, Ohio.",
     "f07": "youth camp",
-    "f08": "youth sports"
+    "f08": "youth sports",
+    "l01": "youth-sports.html"
   },
   "s02": {
     "f01": "our vision",
@@ -20,7 +21,8 @@
     "f04": "Our mission is to inspire and guide you to follow Jesus Christ with all your heart, laying down your hopes, dreams, and desires to live a life all in for Him.",
     "f05": "We are committed to walking beside you and helping you become the person God created you to be. Let's discover together what God is challenging you to do, and we'll support you in achieving it.",
     "f06": "Our meetings are focused on edifying and encouraging one another to walk with Christ.",
-    "f07": "ask about meeting times"
+    "f07": "ask about meeting times",
+    "l01": "contact.html"
   },
   "s03": {
     "f01": "summer",
@@ -29,7 +31,8 @@
     "f04": "Join us for an awesome experience filled with faith, friendship, and fun!",
     "f05": "ask about camp",
     "f06": "/img/youth-camp-banner (1).jpg",
-    "f07": "Teens holding hands in a prayer circle on a grassy field at Be Youth Camp"
+    "f07": "Teens holding hands in a prayer circle on a grassy field at Be Youth Camp",
+    "l01": "contact.html"
   },
   "s04": {
     "f01": "youth socials",
@@ -43,6 +46,8 @@
   "s05": {
     "f01": "Play for the Be Panthers.",
     "f02": "Youth sports",
-    "f03": "Get in touch"
+    "f03": "Get in touch",
+    "l01": "youth-sports.html",
+    "l02": "contact.html"
   }
 }

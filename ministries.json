@@ -17,7 +17,8 @@
     "f02": "Sunday Church",
     "f03": "We believe God has created us to be something very special, and we can only experience all He intended when we humbly submit all that we are to Him.",
     "f04": "Sundays are for worship, prayer, and teaching from God's Word. It's casual, welcoming, and real.",
-    "f05": "plan your visit"
+    "f05": "plan your visit",
+    "l01": "visit.html"
   },
   "s04": {
     "f01": "get involved",
@@ -57,10 +58,17 @@
     "f35": "serving marion",
     "f36": "Outreach",
     "f37": "Emergency housing, Saturday Luncheon, the Clothing Locker and Food Pantry.",
-    "f38": "see our outreach →"
+    "f38": "see our outreach →",
+    "l01": "youth.html",
+    "l02": "youth-sports.html",
+    "l03": "be-complete.html",
+    "l04": "contact.html",
+    "l05": "confession.html",
+    "l06": "outreach.html"
   },
   "s05": {
     "f01": "You were made to be.",
-    "f02": "Join us Sunday"
+    "f02": "Join us Sunday",
+    "l01": "visit.html"
   }
 }

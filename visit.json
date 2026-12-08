@@ -31,6 +31,7 @@
   },
   "s05": {
     "f01": "Have a question before you come?",
-    "f02": "Contact us"
+    "f02": "Contact us",
+    "l01": "contact.html"
   }
 }

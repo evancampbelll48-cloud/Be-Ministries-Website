@@ -18,7 +18,9 @@
     "f07": "The Greenhouse Homeless Shelter",
     "f08": "is under new construction so we can house more people in need.",
     "f09": "About the Greenhouse",
-    "f10": "Read their stories"
+    "f10": "Read their stories",
+    "l01": "greenhouse.html",
+    "l02": "testimonials.html"
   },
   "s03": {
     "f01": "Programs",
@@ -52,11 +54,16 @@
     "f29": "Be Panthers basketball players in a huddle with their coach",
     "f30": "Sports",
     "f31": "Be Panthers gives homeschool, private school, and community athletes a Christ-centered team to play for.",
-    "f32": "Meet the Panthers →"
+    "f32": "Meet the Panthers →",
+    "l01": "contact.html",
+    "l02": "contact.html",
+    "l03": "youth-sports.html"
   },
   "s04": {
     "f01": "Need help, or want to help?",
     "f02": "Contact us",
-    "f03": "Give"
+    "f03": "Give",
+    "l01": "contact.html",
+    "l02": "give.html"
   }
 }

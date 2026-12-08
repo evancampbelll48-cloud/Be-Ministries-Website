@@ -10,7 +10,8 @@
     "f04": "Sign up",
     "f05": "Sports offered",
     "f06": "/img/panthers-logo.png",
-    "f07": "The Be Panthers logo"
+    "f07": "The Be Panthers logo",
+    "l01": "contact.html"
   },
   "s02": {
     "f01": "Who can play",
@@ -60,6 +61,8 @@
   "s05": {
     "f01": "Ready to play?",
     "f02": "Sign up",
-    "f03": "Coach or volunteer"
+    "f03": "Coach or volunteer",
+    "l01": "contact.html",
+    "l02": "contact.html"
   }
 }

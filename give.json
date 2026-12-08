@@ -42,6 +42,7 @@
   },
   "s03": {
     "f01": "Questions about giving?",
-    "f02": "Contact us"
+    "f02": "Contact us",
+    "l01": "contact.html"
   }
 }

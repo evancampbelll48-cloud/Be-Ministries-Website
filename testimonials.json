@@ -41,6 +41,8 @@
   "s03": {
     "f01": "Help write the next story.",
     "f02": "Support the Greenhouse",
-    "f03": "Donate"
+    "f03": "Donate",
+    "l01": "greenhouse.html",
+    "l02": "give.html"
   }
 }

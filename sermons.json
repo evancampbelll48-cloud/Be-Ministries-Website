@@ -28,6 +28,7 @@
   },
   "s04": {
     "f01": "Hear it in person this Sunday.",
-    "f02": "Plan your visit"
+    "f02": "Plan your visit",
+    "l01": "visit.html"
   }
 }
