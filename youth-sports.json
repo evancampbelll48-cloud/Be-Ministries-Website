@@ -8,10 +8,10 @@
     "f02": "Join the Be Panthers.",
     "f03": "A homeschool and community-based athletics and arts program serving families throughout the Marion area. Students don't have to choose between homeschooling and playing sports, theater, and team activities.",
     "f04": "Sign up",
+    "l01": "contact.html",
     "f05": "Sports offered",
     "f06": "/img/panthers-logo.png",
-    "f07": "The Be Panthers logo",
-    "l01": "contact.html"
+    "f07": "The Be Panthers logo"
   },
   "s02": {
     "f01": "Who can play",
@@ -34,6 +34,7 @@
     "f06": "August – October",
     "f07": "Volleyball",
     "f08": "K–5 co-ed · Girls 6–12",
+    "g01": "https://docs.google.com/forms/d/e/1FAIpQLSc943mSx1cW2Q42chZtaUdWbzzhM8QOOnGGWHv-Yg7tPbDWMA/viewform",
     "f09": "Cross Country",
     "f10": "K–12",
     "f11": "/img/cheer.jpg",
@@ -51,13 +52,7 @@
     "f23": "Spring",
     "f24": "March – May",
     "f25": "Track & Field",
-    "f26": "Grades 6–12",
-    "g01": "",
-    "g02": "",
-    "g03": "",
-    "g04": "",
-    "g05": "",
-    "g06": ""
+    "f26": "Grades 6–12"
   },
   "s04": {
     "f01": "State & national competition",
@@ -67,8 +62,8 @@
   "s05": {
     "f01": "Ready to play?",
     "f02": "Sign up",
-    "f03": "Coach or volunteer",
     "l01": "contact.html",
+    "f03": "Coach or volunteer",
     "l02": "contact.html"
   }
 }
