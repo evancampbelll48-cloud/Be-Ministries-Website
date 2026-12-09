@@ -11,8 +11,12 @@
   "s02": {
     "f01": "https://www.youtube.com/live/AKueC8Mfg7s?si=QNQ6sy5GKCRF0Vti",
     "f02": "Featured on YouTube",
-    "f03": "Joy of the Lord Is My Strength",
+    "f03": "All things, to all people to experience the power of God",
     "f04": "For a complete library of sermons and worship songs, visit TheBeChurch on YouTube."
+  },
+  "s05": {
+    "f01": "more sermons",
+    "f02": "Recent messages"
   },
   "s03": {
     "f01": "YouTube",
@@ -30,21 +34,5 @@
     "f01": "Hear it in person this Sunday.",
     "f02": "Plan your visit",
     "l01": "visit.html"
-  },
-  "s05": {
-    "f01": "more sermons",
-    "f02": "Recent messages",
-    "t01": "",
-    "v01": "",
-    "t02": "",
-    "v02": "",
-    "t03": "",
-    "v03": "",
-    "t04": "",
-    "v04": "",
-    "t05": "",
-    "v05": "",
-    "t06": "",
-    "v06": ""
   }
 }
