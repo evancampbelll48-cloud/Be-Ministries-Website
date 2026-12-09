@@ -1,6 +1,11 @@
 (function () {
   var y = document.getElementById('yr'); if (y) y.textContent = new Date().getFullYear();
 
+  // Sport rows with no sign-up link yet stay plain text.
+  document.querySelectorAll('a.sport').forEach(function (a) {
+    if (!a.getAttribute('href')) { a.removeAttribute('href'); a.removeAttribute('target'); a.classList.add('no-link'); }
+  });
+
   // Sermon player: paste any YouTube video link into the editor and it plays right on the page.
   function videoId(url) {
     var m = String(url || '').match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/live\/|\/shorts\/)([A-Za-z0-9_-]{11})/);
