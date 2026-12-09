@@ -641,3 +641,17 @@ main:has(.home-hero) + .statement { display: none; }
 .season a.sport[href] b::after { content: " ↗"; color: var(--sky); font-weight: 500; }
 .season a.sport[href]:hover b { color: var(--blue); text-decoration: underline; text-underline-offset: 4px; }
 .season a.sport[href]:focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
+
+/* Sermons page: videos play on the page */
+.sermon-feature { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+.sermon-feature a.player { display: block; color: #fff; }
+.sermon-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.sermon-tile { display: grid; gap: 12px; align-content: start; }
+.sermon-tile a.player { display: block; color: #fff; }
+.sermon-tile h3 { font-size: 1.15rem; }
+.sermon-tile .play-btn { width: 60px; }
+.sermon-tile .play-btn span { border-left-width: 18px; border-top-width: 11px; border-bottom-width: 11px; margin-left: 5px; }
+@media (max-width: 860px) { .sermon-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .sermon-feature { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .sermon-grid { grid-template-columns: 1fr; } }
+[hidden] { display: none !important; }

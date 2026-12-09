@@ -11,6 +11,13 @@
     var m = String(url || '').match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/live\/|\/shorts\/)([A-Za-z0-9_-]{11})/);
     return m ? m[1] : null;
   }
+  // Sermon slots with no video link are hidden.
+  document.querySelectorAll('.sermon-tile').forEach(function (t) {
+    var a = t.querySelector('a.player'); if (!a || !a.getAttribute('href')) t.hidden = true;
+  });
+  document.querySelectorAll('.sermon-more').forEach(function (s) {
+    if (!s.querySelector('.sermon-tile:not([hidden])')) s.hidden = true;
+  });
   document.querySelectorAll('a.player').forEach(function (p) {
     var id = videoId(p.getAttribute('href'));
     if (!id) return;                         // a channel link just opens YouTube
