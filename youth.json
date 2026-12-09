@@ -30,24 +30,24 @@
     "f03": "At our church, we are proud to offer a fulfilling experience for our youth through our church camp program. Our goal is to inspire a deeper relationship with God while providing a fun and welcoming environment for fellowship.",
     "f04": "Join us for an awesome experience filled with faith, friendship, and fun!",
     "f05": "ask about camp",
+    "l01": "contact.html",
     "f06": "/img/youth-camp-banner (1).jpg",
-    "f07": "Teens holding hands in a prayer circle on a grassy field at Be Youth Camp",
-    "l01": "contact.html"
+    "f07": "Teens holding hands in a prayer circle on a grassy field at Be Youth Camp"
   },
   "s04": {
     "f01": "youth socials",
     "f02": "Follow Be Youth",
     "f03": "Keep up with youth nights, camp and events.",
-    "f04": "https://instagram.com/be_church_marion",
+    "f04": "https://www.instagram.com/thebeyouthstuff/",
     "f05": "instagram",
-    "f06": "https://www.facebook.com/be.church.9",
+    "f06": "https://www.facebook.com/dsn.church",
     "f07": "facebook"
   },
   "s05": {
     "f01": "Play for the Be Panthers.",
     "f02": "Youth sports",
-    "f03": "Get in touch",
     "l01": "youth-sports.html",
+    "f03": "Get in touch",
     "l02": "contact.html"
   }
 }
