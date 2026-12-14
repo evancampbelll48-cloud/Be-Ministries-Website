@@ -1,0 +1,61 @@
+{
+  "page": {
+    "title": "Be Kids · Be Ministries",
+    "description": "Be Kids Ministry in Marion, Ohio: Kids Church every Sunday at 10:30am and every Wednesday at 7pm. Faith, fun and friends."
+  },
+  "s01": {
+    "f01": "be kids ministry",
+    "f02": "Faith. Fun. Friends.",
+    "f03": "Be Kids Ministry is an exciting place for children to grow and learn in their relationship with God.",
+    "f04": "plan your visit",
+    "l01": "visit.html",
+    "f05": "follow be kids on facebook",
+    "l02": "https://www.facebook.com/be.church.9",
+    "f06": "/img/be-kids-logo.png",
+    "f07": "Be Kids logo"
+  },
+  "s02": {
+    "f01": "kids church",
+    "f02": "Twice a week",
+    "f03": "Sundays",
+    "f04": "10:30am",
+    "f05": "Kids Church",
+    "f06": "Free breakfast for everyone at 10:00am. Then kids enjoy Bible lessons, games and activities while parents and teens are in the main service.",
+    "f07": "Wednesdays",
+    "f08": "7:00pm",
+    "f09": "Kids Church",
+    "f10": "A fun night of learning, growing and discovering. We also have classes for teens and adults, so the whole family has somewhere to be."
+  },
+  "s03": {
+    "f01": "what kids learn",
+    "f02": "One big idea each week",
+    "f03": "Every lesson has a Big Idea, a Big Point and a Big Word from the Bible that kids can take home.",
+    "f04": "This week: Christmas Mystery",
+    "f05": "Big idea",
+    "f06": "Mystery of the messengers",
+    "f07": "Big point",
+    "f08": "The mystery of Jesus is good news",
+    "f09": "Big word",
+    "f10": "For there is born to you this day in the city of David a Savior, who is Christ the Lord.",
+    "f11": "Luke 2:11 (NKJV)"
+  },
+  "s04": {
+    "f01": "more than sundays",
+    "f02": "Where kids belong",
+    "f03": "/img/outreach-meal.jpg",
+    "f04": "Families and kids sharing a meal together at Be Ministries",
+    "f05": "Kids Camp",
+    "f06": "A summer of faith, games and friends outdoors.",
+    "f07": "Parties",
+    "f08": "Celebrations through the year, like our Thanksgiving party.",
+    "f09": "Whole-family nights",
+    "f10": "Kids, teens and adults each have a class on Wednesday nights."
+  },
+  "s05": {
+    "f01": "Bring the whole family.",
+    "f02": "Plan your visit",
+    "l01": "visit.html",
+    "f03": "See all program times",
+    "l02": "schedule.html"
+  }
+}
