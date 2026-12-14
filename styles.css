@@ -655,3 +655,19 @@ main:has(.home-hero) + .statement { display: none; }
 @media (max-width: 700px) { .sermon-feature { grid-template-columns: 1fr; } }
 @media (max-width: 520px) { .sermon-grid { grid-template-columns: 1fr; } }
 [hidden] { display: none !important; }
+
+/* ---------- Program Times ---------- */
+.week { display: grid; border-top: 1px solid var(--line); }
+.day { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 8fr); gap: 24px; align-items: baseline; padding-block: clamp(18px, 2.6vw, 28px); border-bottom: 1px solid var(--line); }
+.day h3 { font-size: clamp(26px, 3.6vw, 44px); }
+.day ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.day .ev { display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); gap: 16px; align-items: baseline; }
+.day .t { font-family: var(--mono); font-size: 15px; letter-spacing: .02em; color: var(--blue); font-variant-numeric: tabular-nums; }
+.day .n { font-size: 1.12rem; font-weight: 500; }
+.day .ev:has(.n:empty) { display: none; }
+.day:not(:has(.n:not(:empty))) { display: none; }
+.day.today { background: var(--soft); box-shadow: -16px 0 0 var(--soft), 16px 0 0 var(--soft); }
+.day.today h3::after { content: " · today"; font-family: var(--mono); font-size: 13px; font-weight: 500; letter-spacing: .06em; color: var(--blue); vertical-align: middle; }
+.week-note { margin-top: 20px; color: var(--muted); }
+@media (max-width: 700px) { .day { grid-template-columns: 1fr; gap: 10px; } .day .ev { grid-template-columns: 1fr; gap: 2px; } }
+@media (max-width: 1240px) and (min-width: 1001px) { .nav a { padding: 8px 8px; font-size: 13px; } }

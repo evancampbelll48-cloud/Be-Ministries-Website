@@ -15,8 +15,8 @@
   "s04": {
     "f01": "Service times",
     "f02": "Sundays at Be",
-    "f03": "Service times:",
-    "f04": "call (740) 382-9507 or message us on Facebook for this week's schedule.",
+    "f03": "Sundays:",
+    "f04": "9:00am Bible study, 10:30am worship service, and 7:00pm evening worship.",
     "f05": "We meet at 193 E Church St in downtown Marion. Come a few minutes early to say hello and find a seat.",
     "f06": "https://maps.google.com/?cid=9791307930493715862",
     "f07": "Get directions",
@@ -27,7 +27,9 @@
     "f12": "Worship & the Word",
     "f13": "We sing, pray, and open the Bible together with teaching for everyday life.",
     "f14": "Real people",
-    "f15": "No one has it all together here. Ask questions, and take your time."
+    "f15": "No one has it all together here. Ask questions, and take your time.",
+    "f16": "see all program times",
+    "l02": "schedule.html"
   },
   "s05": {
     "f01": "Have a question before you come?",

@@ -24,15 +24,17 @@
     "f22": "Testimonials",
     "f23": "Sermons",
     "f24": "Contact",
-    "f25": "Give"
+    "f25": "Give",
+    "f26": "Times",
+    "f27": "Program Times"
   },
   "visit": {
     "f01": "Where",
     "f02": "193 E Church St",
     "f03": "Marion, OH 43302",
     "f04": "Sundays",
-    "f05": "Worship service",
-    "f06": "Call or message us for this week's times",
+    "f05": "10:30am Worship",
+    "f06": "9:00am Bible study · 7:00pm evening worship",
     "f07": "Questions?",
     "f08": "(740) 382-9507",
     "f09": "be@be-church.com"
@@ -64,6 +66,7 @@
     "f18": "Instagram",
     "f19": "©",
     "f20": "Be Ministries · Marion, Ohio",
-    "f21": "You were made to be."
+    "f21": "You were made to be.",
+    "f22": "Program times"
   }
 }

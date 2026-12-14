@@ -1,6 +1,10 @@
 (function () {
   var y = document.getElementById('yr'); if (y) y.textContent = new Date().getFullYear();
 
+  // Program Times: highlight today's row.
+  var today = ['sunday','monday','tuesday','wednesday','thursday','friday','saturday'][new Date().getDay()];
+  var row = document.querySelector('.day[data-day="' + today + '"]'); if (row) row.classList.add('today');
+
   // Sport rows with no sign-up link yet stay plain text.
   document.querySelectorAll('a.sport').forEach(function (a) {
     if (!a.getAttribute('href')) { a.removeAttribute('href'); a.removeAttribute('target'); a.classList.add('no-link'); }
