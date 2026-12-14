@@ -1,7 +1,7 @@
 {
   "page": {
     "title": "Ministries · Be Ministries",
-    "description": "Sunday church, Be Youth, Be Panthers, Be Complete, Be Free and confession at Be Ministries."
+    "description": "Sunday church, Be Youth, Be Kids, Be Panthers, Be Complete, Be Free and confession at Be Ministries."
   },
   "s01": {
     "f01": "ministries",
@@ -64,7 +64,14 @@
     "l03": "be-complete.html",
     "l04": "contact.html",
     "l05": "confession.html",
-    "l06": "outreach.html"
+    "l06": "outreach.html",
+    "k01": "/img/be-kids-logo.png",
+    "k02": "Be Kids logo",
+    "k03": "kids",
+    "k04": "Be Kids",
+    "k05": "Kids Church every Sunday at 10:30am and Wednesday at 7pm. Faith, fun and friends.",
+    "k06": "see be kids →",
+    "k07": "kids.html"
   },
   "s05": {
     "f01": "You were made to be.",

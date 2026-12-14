@@ -699,3 +699,13 @@ main:has(.home-hero) + .statement { display: none; }
 .big.word p { font-weight: 500; font-style: italic; }
 .big cite { font-style: normal; font-family: var(--mono); font-size: 13px; color: var(--muted); }
 @media (max-width: 760px) { .lesson-grid { grid-template-columns: 1fr; } }
+
+/* Ministries: Be Kids logo card, and a lone last card spans the row */
+.program.logo-card .photo { background: #fff; display: grid; place-items: center; }
+.program.logo-card .photo img { width: auto; height: 82%; object-fit: contain; }
+.programs > .program:last-child:nth-child(odd) { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto; }
+.programs > .program:last-child:nth-child(odd) .photo { aspect-ratio: auto; min-height: 100%; }
+@media (max-width: 760px) { .programs > .program:last-child:nth-child(odd) { grid-template-columns: 1fr; } .programs > .program:last-child:nth-child(odd) .photo { aspect-ratio: 16 / 10; } }
+/* 10 top-menu links: tighten, and switch to the Menu button a bit sooner */
+@media (max-width: 1240px) and (min-width: 1101px) { .nav a { padding: 8px 7px; font-size: 12.5px; } }
+@media (max-width: 1100px) { .nav { display: none; } .menu { display: block; } }
