@@ -721,3 +721,7 @@ main:has(.home-hero) + .statement { display: none; }
 .map-box figcaption { display: flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .map-box .pin { width: 12px; height: 12px; background: var(--sky); flex: none; }
 @media (max-width: 860px) { .site-grid { grid-template-columns: 1fr; } .map-frame { aspect-ratio: 1 / 1; } }
+
+/* 11 top-menu links */
+@media (max-width: 1360px) and (min-width: 1181px) { .nav { gap: 0; } .nav a { padding: 8px 6px; font-size: 12px; letter-spacing: .04em; } }
+@media (max-width: 1180px) { .nav { display: none; } .menu { display: block; } }
