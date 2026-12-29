@@ -19,9 +19,7 @@
     "f02": "Standing in the gap since our first shelter",
     "f03": "At Be Ministries, we believe that God has created each person with a unique and special purpose. Through humble submission to Him, we can experience the fullness of His plan.",
     "f04": "Our men's shelter in Marion, Ohio, offers housing, guidance, and prayer to homeless men, including those with felony convictions, providing a safe and supportive community where they can rebuild their lives and discover their purpose in Christ.",
-    "f05": "For over 21 years, we have faithfully served the men of our community, beginning with our first shelter on State Street, then moving to Main Street, and now serving from our current location on Prospect Street. Throughout these years, our mission has remained the same: to provide emergency housing for men in need. And as long as God provides, we will continue to stand in the gap for those He sends our way.",
-    "f06": "/img/greenhouse-house.jpg",
-    "f07": "The Greenhouse Homeless Shelter, a brick house in Marion"
+    "f05": "For over 21 years, we have faithfully served the men of our community, beginning with our first shelter on State Street, then Main Street, then Prospect Street. Now the Greenhouse is putting down roots at 217 Neil Avenue, where we're building a brand-new shelter. Our mission has never changed: to provide emergency housing for men in need. And as long as God provides, we will keep standing in the gap for those He sends our way."
   },
   "s03": {
     "f01": "Our vision",
@@ -30,7 +28,7 @@
     "f04": "Unfortunately, with new laws limiting residential homes to 5 persons, we now have to expand our shelters with more units, making these fundraising goals more important than ever.",
     "f05": "Phase one",
     "f06": "$80,000",
-    "f07": "A new shelter on our current property",
+    "f07": "A new shelter at 217 Neil Avenue",
     "f08": "Help us build a new shelter that will house 5 homeless men at a time, offering refuge, restoration, and a fresh start.",
     "f09": "Phase two",
     "f10": "$100,000",
@@ -69,5 +67,18 @@
     "f03": "Become a sponsor",
     "l01": "give.html",
     "l02": "contact.html"
+  },
+  "s06": {
+    "f01": "the new greenhouse",
+    "f02": "Building a new shelter on Neil Avenue",
+    "f03": "The next chapter of the Greenhouse is happening at 217 Neil Avenue in Marion. On this property we're building a brand-new shelter designed to house five men at a time, giving each of them a safe place to sleep, guidance, prayer and a fresh start.",
+    "f04": "New rules limit residential homes to five people, so a purpose-built shelter is how we keep our doors open to everyone God sends our way. Construction depends on our church family and community partners, and every gift, prayer and volunteer hour moves it forward.",
+    "f05": "Phase one: an $80,000 shelter for five men",
+    "f06": "Room to add more units as the need grows",
+    "f07": "Close to downtown Marion and the Be Ministries church building",
+    "f08": "help build it",
+    "l01": "give.html",
+    "f09": "get directions",
+    "f10": "217 Neil Ave, Marion, OH 43302"
   }
 }

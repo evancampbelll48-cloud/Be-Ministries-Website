@@ -1,6 +1,15 @@
 (function () {
   var y = document.getElementById('yr'); if (y) y.textContent = new Date().getFullYear();
 
+  // Maps: show the address typed in the editor, and point "get directions" at it.
+  document.querySelectorAll('.map-box').forEach(function (m) {
+    var addr = m.getAttribute('data-address'); if (!addr) return;
+    var q = encodeURIComponent(addr);
+    var f = m.querySelector('iframe'); if (f) f.src = 'https://maps.google.com/maps?q=' + q + '&z=16&output=embed';
+    var sec = m.closest('section');
+    (sec ? sec.querySelectorAll('a.map-dir') : []).forEach(function (a) { a.href = 'https://www.google.com/maps/dir/?api=1&destination=' + q; });
+  });
+
   // Program Times: highlight today's row.
   var today = ['sunday','monday','tuesday','wednesday','thursday','friday','saturday'][new Date().getDay()];
   var row = document.querySelector('.day[data-day="' + today + '"]'); if (row) row.classList.add('today');
