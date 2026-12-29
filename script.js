@@ -49,3 +49,12 @@
     });
   });
 })();
+
+/* Church app box: hide empty store buttons; put the visitor's phone type first */
+(function () {
+  var band = document.querySelector('.app-band'); if (!band) return;
+  var btns = band.querySelectorAll('.app-btn'), shown = 0;
+  btns.forEach(function (a) { if (!a.getAttribute('href')) a.hidden = true; else shown++; });
+  if (!shown) { band.hidden = true; return; }
+  if (/android/i.test(navigator.userAgent)) { var an = band.querySelector('[data-store="android"]'); an.parentNode.insertBefore(an, an.parentNode.firstChild); }
+})();

@@ -769,3 +769,20 @@ main:has(.home-hero) + .statement { display: none; }
 /* Fact boxes beside text get two across on tablets so long words fit */
 @media (max-width: 1100px) and (min-width: 621px) { .split .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .fact { min-width: 0; } .fact h3 { overflow-wrap: break-word; }
+
+/* ---------- Home: church app download box ---------- */
+.app-band { background: var(--navy-deep, #0c0c10); color: #fff; border-top: 1px solid rgb(255 255 255 / .12); }
+.app-band .inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; padding-block: clamp(28px, 5vw, 48px); }
+.app-copy { display: grid; gap: 8px; min-width: 0; }
+.app-band .eyebrow { color: var(--sky); }
+.app-band h2 { color: #fff; font-size: clamp(26px, 4vw, 44px); text-transform: uppercase; }
+.app-band p:not(.eyebrow) { color: #fff; opacity: .8; margin: 0; }
+.app-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+.app-btn { display: inline-flex; align-items: center; gap: 12px; min-width: 200px; padding: 12px 22px; border: 1px solid rgb(255 255 255 / .5); color: #fff; text-decoration: none; transition: background .2s ease, color .2s ease, border-color .2s ease; }
+.app-btn svg { width: 28px; height: 28px; flex: none; }
+.app-btn span { display: grid; font-family: var(--sans, inherit); font-size: 20px; font-weight: 700; line-height: 1.1; }
+.app-btn small { font-family: var(--mono); font-size: 11px; font-weight: 400; letter-spacing: .08em; text-transform: uppercase; opacity: .8; }
+.app-btn:hover, .app-btn:focus-visible { background: var(--sky); border-color: var(--sky); color: #0c0c10; }
+.app-btn[href=""] { display: none; }
+.app-band:not(:has(.app-btn:not([href=""]))) { display: none; }
+@media (max-width: 560px) { .app-buttons { width: 100%; } .app-btn { flex: 1 1 100%; } }
