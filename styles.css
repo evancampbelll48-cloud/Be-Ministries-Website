@@ -725,3 +725,47 @@ main:has(.home-hero) + .statement { display: none; }
 /* 11 top-menu links */
 @media (max-width: 1360px) and (min-width: 1181px) { .nav { gap: 0; } .nav a { padding: 8px 6px; font-size: 12px; letter-spacing: .04em; } }
 @media (max-width: 1180px) { .nav { display: none; } .menu { display: block; } }
+
+/* ---------- Home: 8 buttons around the slogan ---------- */
+.home-links a:nth-child(n) { top: auto; bottom: auto; left: auto; right: auto; }
+.home-links a:nth-child(1) { top: 5%;  left: 2%; }
+.home-links a:nth-child(3) { top: 14%; left: 25%; }
+.home-links a:nth-child(8) { top: 4%;  left: 48%; animation-delay: -1.8s; }
+.home-links a:nth-child(2) { top: 11%; right: 2%; }
+.home-links a:nth-child(4) { bottom: 7%;  left: 2%; }
+.home-links a:nth-child(7) { bottom: 15%; left: 22%; animation-delay: -3.6s; }
+.home-links a:nth-child(5) { bottom: 15%; left: 51%; }
+.home-links a:nth-child(6) { bottom: 6%;  right: 2%; }
+@media (max-height: 760px) and (min-width: 761px) {
+  .home-links a:nth-child(7) { bottom: 11%; left: 21%; }
+  .home-links a:nth-child(5) { bottom: 11%; left: 53%; }
+}
+@media (max-width: 1100px) and (min-width: 761px) {
+  .home-links a, .home-links a:nth-child(n) { padding: 14px 18px; font-size: 14px; }
+  .home-links a:nth-child(3) { top: 17%; left: 27%; }
+  .home-links a:nth-child(8) { top: 5%; left: 47%; }
+}
+@media (max-width: 760px) {
+  .home-links a, .home-links a:nth-child(n) { padding: 13px 14px; font-size: 13px; }
+  .home-links a:nth-child(1) { right: auto; top: max(6px, calc(50% - 20vw - 260px)); left: 0; }
+  .home-links a:nth-child(2) { left: auto; top: max(6px, calc(50% - 20vw - 260px)); right: 0; }
+  .home-links a:nth-child(3) { right: auto; top: max(64px, calc(50% - 20vw - 200px)); left: 0; }
+  .home-links a:nth-child(8) { left: auto; top: max(64px, calc(50% - 20vw - 200px)); right: 0; }
+  .home-links a:nth-child(4) { right: auto; bottom: max(108px, calc(50% - 20vw - 200px)); left: 0; }
+  .home-links a:nth-child(7) { left: auto; bottom: max(108px, calc(50% - 20vw - 200px)); right: 0; }
+  .home-links a:nth-child(5) { right: auto; bottom: max(50px, calc(50% - 20vw - 260px)); left: 0; }
+  .home-links a:nth-child(6) { left: auto; bottom: max(50px, calc(50% - 20vw - 260px)); right: 0; }
+}
+
+/* Be Panthers logo keeps its shape at every size */
+.panthers-hero img { height: auto; aspect-ratio: auto; object-fit: contain; }
+
+/* Page headers with a logo (Greenhouse) stack on phones */
+@media (max-width: 760px) {
+  .page-hero .inner { grid-template-columns: minmax(0, 1fr); }
+  .page-hero .gh-logo { order: -1; justify-self: start; max-width: 190px; padding: 12px; }
+}
+
+/* Fact boxes beside text get two across on tablets so long words fit */
+@media (max-width: 1100px) and (min-width: 621px) { .split .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.fact { min-width: 0; } .fact h3 { overflow-wrap: break-word; }
